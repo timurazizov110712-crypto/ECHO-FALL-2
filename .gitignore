@@ -1,0 +1,11 @@
+node_modules/
+dist/
+test-output/
+.DS_Store
+/Play ECHO FALL.html
+/ECHO FALL - Share.zip
+.env
+.env.*
+!.env.example
+*.pem
+*.key

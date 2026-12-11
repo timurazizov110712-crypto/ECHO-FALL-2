@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#121c19"><title>ECHO FALL 2.0 — The Lowwater Relay</title><link rel="icon" href="data:,"><style>/*__STYLES__*/</style></head>
+<body>
+<main id="app">
+  <canvas id="world" aria-label="First-person view of Lowwater" tabindex="-1"></canvas>
+  <section id="titleScreen" aria-label="Title screen">
+    <div class="keyart"></div><div class="titleShade"></div><div class="frameCorners"></div>
+    <header class="mast"><div class="brand"><span class="atlas-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>THE SHATTERED ATLAS</span></div><span class="build"><i></i> ECHO FALL <b>2.0</b></span></header>
+    <div class="hero">
+      <div class="kicker"><span class="signal-rule"></span>TIDEFEN COAST <span class="slash">/</span> CHAPTER 01</div>
+      <h1>ECHO<span>FALL</span></h1>
+      <h2>The Lowwater Relay</h2>
+      <p>Somewhere beyond the broken spillway, a ferry is still calling. You have one reel left to answer.</p>
+      <button id="begin" class="primary"><span id="beginText">Begin expedition</span><span aria-hidden="true">↗</span></button>
+      <div class="titleLinks"><button data-open="guide">Field manual</button><span></span><button data-open="settings">Settings</button></div>
+    </div>
+    <footer class="titleFooter"><div class="frequency"><span class="wave" aria-hidden="true"></span><span>HAVEN RADIO <b>88.4 MHz</b></span></div><button id="classicBtn">Play the original <span aria-hidden="true">↗</span></button></footer>
+  </section>
+  <section id="hud" hidden aria-label="Expedition instruments">
+    <div class="compass"><div class="compassTape"></div><b id="bearing"></b><span id="bearingMark"></span></div>
+    <div class="missionHud"><div class="eyeline"><span class="diamond"></span> CURRENT TASK</div><b id="hudMission"></b><span id="hudInstruction"></span><small id="hudRegion"></small></div>
+    <div class="hudTools"><button data-open="map" aria-label="Open map">M <span>Map</span></button><button data-open="pack" aria-label="Open inventory">B <span>Inventory</span></button><button data-open="pause" aria-label="Pause expedition">Ⅱ</button></div>
+    <div id="threat" hidden><i></i><span></span></div><div id="sight"><i></i><i></i></div><span id="hitMarker" hidden>×</span><div id="worldmark" hidden><i></i><small></small></div>
+    <div id="interact" hidden><kbd>E</kbd><span></span></div>
+    <div class="vitals"><div class="eyeline">FIELD CONDITION</div><div class="vital"><label for="hpBar">Health</label><meter id="hpBar" max="100"></meter><b id="hpVal"></b></div><div class="vital"><label for="stBar">Stamina</label><meter id="stBar" max="100"></meter><b id="stVal"></b></div><div class="vital"><label for="heatBar">Warmth</label><meter id="heatBar" max="100"></meter><b id="heatVal"></b></div></div>
+    <div class="receiverHud"><div id="weaponName" class="eyeline">Pulse rifle</div><div class="ammoLine"><b id="ammoCount">12</b><span id="ammoReserve">/ 30</span></div><small id="reloadHelp"></small><div id="receiverStatus">Echo Sight ready</div><small id="cellStatus"></small></div>
+    <p id="helpStrip"></p>
+    <div id="radioCaption" role="status" hidden><div class="eyeline" id="radioTitle"></div><span id="radioText"></span></div>
+    <div id="damageFlash"></div>
+  </section>
+  <section id="panel" hidden role="dialog" aria-modal="true" aria-labelledby="panelHeading"><div class="panelBox"><div class="panelTop"><div class="brand"><span class="tiny-mark">◇</span> HAVEN FIELD KIT</div><button id="closePanel" aria-label="Close panel">Close <kbd>Esc</kbd></button></div><nav id="panelNav"></nav><div id="panelBody"></div></div></section>
+  <div id="loading" hidden role="status"><div class="loadRing"></div><b>Tuning the field receiver</b><small>LOWWATER RELAY</small></div>
+  <section id="classic" hidden><button id="closeClassic">← Return to ECHO FALL 2.0</button></section>
+  <input id="importFile" type="file" accept="application/json,.json" hidden>
+  <div id="notice" role="status" hidden></div>
+</main><script>/*__BUNDLE__*/</script></body></html>
